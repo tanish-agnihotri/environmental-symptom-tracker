@@ -109,9 +109,9 @@ void analyzeData() {
             return;
         }
 
-        double headachePressureSum = 0;
+        double headachePressure = 0, headacheTemp = 0, headacheHumidity = 0;
         int headacheDays = 0;
-        double clearPressureSum = 0;
+        double clearPressure = 0, clearTemp = 0, clearHumidity = 0;
         int clearDays = 0;
 
         // Start at index 1 to skip the header row
@@ -123,25 +123,37 @@ void analyzeData() {
 
             String symptom = parts[1];
             double pressure = Double.parseDouble(parts[2]);
+            double temp = Double.parseDouble(parts[3]);
+            double humidity = Double.parseDouble(parts[4]);
 
             if (symptom.equals("Y")) {
-                headachePressureSum += pressure;
+                headachePressure += pressure;
+                headacheTemp += temp;
+                headacheHumidity += humidity;
                 headacheDays++;
             } else if (symptom.equals("N")) {
-                clearPressureSum += pressure;
+                clearPressure += pressure;
+                clearTemp += temp;
+                clearHumidity += humidity;
                 clearDays++;
             }
         }
 
         IO.println("\n--- Analysis Results ---");
         if (headacheDays > 0) {
-            IO.println("Average Pressure on Headache Days: " + (headachePressureSum / headacheDays) + " hPa");
+            IO.println("[Days WITH Symptoms]");
+            IO.println("Avg Pressure: " + String.format("%.2f", headachePressure / headacheDays) + " hPa");
+            IO.println("Avg Temperature: " + String.format("%.2f", headacheTemp / headacheDays) + " °C");
+            IO.println("Avg Humidity: " + String.format("%.2f", headacheHumidity / headacheDays) + "%");
         } else {
             IO.println("No headache days logged yet.");
         }
 
         if (clearDays > 0) {
-            IO.println("Average Pressure on Clear Days: " + (clearPressureSum / clearDays) + " hPa");
+            IO.println("[Days WITHOUT Symptoms]");
+            IO.println("Avg Pressure: " + String.format("%.2f", clearPressure / clearDays) + " hPa");
+            IO.println("Avg Temperature: " + String.format("%.2f", clearTemp / clearDays) + " °C");
+            IO.println("Avg Humidity: " + String.format("%.2f", clearHumidity / clearDays) + "%");
         } else {
             IO.println("No clear days logged yet.");
         }
