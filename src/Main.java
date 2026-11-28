@@ -43,8 +43,15 @@ void main() {
 }
 
 void logData() {
-    String symptom = IO.readln("Did you experience brain fog or a headache today? (Y/N): ").toUpperCase();
+    String symptom = "";
     
+    while (!symptom.equals("Y") && !symptom.equals("N")) {
+        symptom = IO.readln("Did you experience brain fog or a headache today? (Y/N): ").toUpperCase();
+        if (!symptom.equals("Y") && !symptom.equals("N")) {
+            IO.println("Invalid input. Please enter 'Y' for Yes or 'N' for No.");
+        }
+    }
+
     IO.println("Fetching current weather data for West Lafayette...");
 
     try {
@@ -146,8 +153,10 @@ void analyzeData() {
 }
 
 String extractJsonValue(String json, String key) {
-    int keyIndex = json.indexOf(key);
-    if (keyIndex == -1) return "0";
+    int keyIndex = json.lastIndexOf(key);
+    if (keyIndex == -1) {
+        return "0";
+    }
     
     int startIndex = keyIndex + key.length();
     int endIndex = json.indexOf(",", startIndex);
