@@ -6,6 +6,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;
 import java.time.LocalDate;
+import java.util.List;
 
 void main() {
     boolean running = true;
@@ -31,7 +32,7 @@ void main() {
         if (choice == 1) {
             logData();
         } else if (choice == 2) {
-            IO.println("Analyzing data... (coming soon)");
+            analyzeData();
         } else if (choice == 3) {
             running = false;
             IO.println("Goodbye!");
@@ -84,6 +85,63 @@ void logData() {
 
     } catch (Exception e) {
         IO.println("Error saving data. Make sure you have internet and file permissions.");
+    }
+}
+
+void analyzeData() {
+    Path filePath = Path.of("symptoms_log.csv");
+    if (!Files.exists(filePath)) {
+        IO.println("No data found! Please log some data first.");
+        return;
+    }
+
+    try {
+        List<String> lines = Files.readAllLines(filePath);
+        if (lines.size() <= 1) {
+            IO.println("Not enough data to analyze yet. Please log more days.");
+            return;
+        }
+
+        double headachePressureSum = 0;
+        int headacheDays = 0;
+        double clearPressureSum = 0;
+        int clearDays = 0;
+
+        // Start at index 1 to skip the header row
+        for (int i = 1; i < lines.size(); i++) {
+            String[] parts = lines.get(i).split(",");
+            if (parts.length < 5) {
+                continue; // skip broken lines
+            }
+
+            String symptom = parts[1];
+            double pressure = Double.parseDouble(parts[2]);
+
+            if (symptom.equals("Y")) {
+                headachePressureSum += pressure;
+                headacheDays++;
+            } else if (symptom.equals("N")) {
+                clearPressureSum += pressure;
+                clearDays++;
+            }
+        }
+
+        IO.println("\n--- Analysis Results ---");
+        if (headacheDays > 0) {
+            IO.println("Average Pressure on Headache Days: " + (headachePressureSum / headacheDays) + " hPa");
+        } else {
+            IO.println("No headache days logged yet.");
+        }
+
+        if (clearDays > 0) {
+            IO.println("Average Pressure on Clear Days: " + (clearPressureSum / clearDays) + " hPa");
+        } else {
+            IO.println("No clear days logged yet.");
+        }
+        IO.println("------------------------");
+
+    } catch (Exception e) {
+        IO.println("Error reading the data file.");
     }
 }
 
