@@ -19,6 +19,7 @@ void main() {
         IO.println("1. Log Today's Data");
         IO.println("2. Run Analysis");
         IO.println("3. Exit");
+        IO.println("4. Clear/Delete Log");
         
         String input = IO.readln("Choose an option: ");
         int choice = 0;
@@ -26,7 +27,7 @@ void main() {
         try {
             choice = Integer.parseInt(input);
         } catch (NumberFormatException e) {
-            // 
+            IO.println("Invalid input. Please enter a number.");
         }
 
         if (choice == 1) {
@@ -36,8 +37,10 @@ void main() {
         } else if (choice == 3) {
             running = false;
             IO.println("Goodbye!");
+        } else if (choice == 4) {
+            clearLog();
         } else {
-            IO.println("Invalid choice. Please try again.");
+            IO.println("Invalid choice. Please enter 1, 2, 3, or 4.");
         }
     }
 }
@@ -164,6 +167,21 @@ void analyzeData() {
     }
 }
 
+void clearLog() {
+    String confirm = IO.readln("Are you sure you want to delete all logged data? This cannot be undone. (Y/N): ").toUpperCase();
+    
+    if (confirm.equals("Y")) {
+        try {
+            Files.deleteIfExists(Path.of("symptoms_log.csv"));
+            IO.println("Log file successfully deleted. Starting fresh!");
+        } catch (Exception e) {
+            IO.println("Failed to delete log file.");
+        }
+    } else {
+        IO.println("Deletion cancelled. Your data is safe.");
+    }
+}
+
 String extractJsonValue(String json, String key) {
     int keyIndex = json.lastIndexOf(key);
     if (keyIndex == -1) {
@@ -176,3 +194,4 @@ String extractJsonValue(String json, String key) {
     
     return json.substring(startIndex, endIndex).trim();
 }
+
