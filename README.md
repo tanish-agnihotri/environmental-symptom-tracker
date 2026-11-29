@@ -23,6 +23,6 @@ This is a Java command-line tool where the user can log their daily symptoms (Ye
 *(will fill later)*
 
 ## Roadmap
-- [ ] Add a feature to edit or delete previous entries if a mistake was made.
+- [x] Add a feature to wipe previous entries if data was corrupted.
 - [ ] Implement a terminal-based ASCII chart to visually plot pressure trends over the last 7 days.
 - [ ] Allow the user to track multiple different symptoms (e.g., sleep quality, caffeine intake alongside headaches).
