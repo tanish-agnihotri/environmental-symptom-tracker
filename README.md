@@ -94,4 +94,4 @@ To verify the program works end-to-end:
 - [ ] Allow the user to track multiple different symptoms (e.g., sleep quality, caffeine intake alongside headaches).
 
 ## Demo
-[Video Walkthrough Link]([(https://drive.google.com/drive/folders/1Bg06yAQGxilWQ3L8OxT4wZnuho1D3qKN?usp=sharing)])
+[Video Walkthrough Link](https://drive.google.com/drive/folders/1Bg06yAQGxilWQ3L8OxT4wZnuho1D3qKN?usp=sharing)
