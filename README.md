@@ -1,14 +1,13 @@
 # environmental-symptom-tracker
-A Java CLI tool that tracks daily medical symptoms and automatically correlates them with environmental factors using live weather APIs.
+A Java CLI tool that tracks daily medical symptoms and automatically correlates them with environmental factors using a live weather API.
 
 ## The Problem
-I experience unusual morning brain fog and localized headaches that neurology appointments haven't explained. Tracking these symptoms manually feels overly subjective and creates unhelpful variability. Because I live in a dorm on a bunk bed, I cannot rely on sleep-tracking apps. I need a tool that can automatically track objective environmental factors, like barometric pressure and humidity changes, and correlate them with my symptoms to help me and my neurologist find actionable patterns.
+I experience unusual morning brain fog and localized headaches that neurology appointments haven't explained. Tracking these symptoms manually feels overly subjective and creates unhelpful variability. Since I live in a dorm on a bunk bed, I cannot rely on sleep-tracking apps because they track micro-movements that can be caused by roommates. I decided to approach my issue from a different angle by tracking environmental factors. I need a tool that can automatically track objective environmental factors, like barometric pressure and humidity changes, and correlate them with my symptoms to help me and my neurologist find actionable patterns.
 
 ## How It Works
 This is a Java command-line tool. When the user selects Option 1, **the program first explicitly prompts the user to enter their symptom status for the day (Yes/No) using an input validation loop.** Only after the user confirms their status does the program ping the Open-Meteo API to fetch the live barometric pressure, temperature, and humidity. It then combines the user's manual entry with the API response and saves it as a new row in a local CSV file located in a dedicated `data/` folder. The user can also run an "Analyze" command to calculate average pressure, temperature, and humidity on days with symptoms versus days without.
 
 ![System Diagram](System_Diagram.png)
-*(Note: The editable source file `System_Diagram.drawio` is included in the root of this repository as per project requirements).*
 
 ## Tech Stack
 - **Language:** Java 25+ (Tested on JDK 27, using compact source files and `IO`)
