@@ -8,6 +8,8 @@ import java.nio.file.StandardOpenOption;
 import java.time.LocalDate;
 import java.util.List;
 
+
+
 void main() {
     boolean running = true;
 
@@ -20,14 +22,16 @@ void main() {
         IO.println("2. Run Analysis");
         IO.println("3. Exit");
         IO.println("4. Clear/Delete Log");
-        
+
         String input = IO.readln("Choose an option: ");
         int choice = 0;
-        
+
         try {
             choice = Integer.parseInt(input);
         } catch (NumberFormatException e) {
             IO.println("Invalid input. Please enter a number.");
+            // Restart loop immediately so the else block below doesn't print a second error message
+            continue;
         }
 
         if (choice == 1) {
@@ -47,7 +51,7 @@ void main() {
 
 void logData() {
     String symptom = "";
-    
+
     while (!symptom.equals("Y") && !symptom.equals("N")) {
         symptom = IO.readln("Did you experience brain fog or a headache today? (Y/N): ").toUpperCase();
         if (!symptom.equals("Y") && !symptom.equals("N")) {
@@ -61,29 +65,27 @@ void logData() {
 
         // I chose Java's built-in HttpClient so I wouldn't have to install external 
         // libraries just to make a simple GET request.
+        HttpClient client = HttpClient.newHttpClient();
 
-         HttpClient client = HttpClient.newHttpClient();
-        
-        // URL pulls current temperature, humidity, and surface pressure for West Lafayette, IN
+        // Hardcoded to West Lafayette, IN coordinates since this tool is scoped for local campus tracking
         String url = "https://api.open-meteo.com/v1/forecast?latitude=40.4259&longitude=-86.9081&current=temperature_2m,relative_humidity_2m,surface_pressure";
 
         HttpRequest request = HttpRequest.newBuilder()
-            .uri(URI.create(url))
-            .GET()
-            .build();
+                .uri(URI.create(url))
+                .GET()
+                .build();
 
         HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
 
         String json = response.body();
 
-        // Extracts the values for temperature, humidity, and pressure from the JSON
+        // Parse manually instead of adding a Gson/Jackson dependency to keep the MVP lightweight and self-contained
         String tempStr = extractJsonValue(json, "\"temperature_2m\":");
         String humidityStr = extractJsonValue(json, "\"relative_humidity_2m\":");
         String pressureStr = extractJsonValue(json, "\"surface_pressure\":");
 
         String date = LocalDate.now().toString();
         String csvLine = date + "," + symptom + "," + pressureStr + "," + tempStr + "," + humidityStr + "\n";
-        
 
         Path dataDir = Path.of("data");
         if (!Files.exists(dataDir)) {
@@ -92,13 +94,14 @@ void logData() {
 
         Path filePath = Path.of("data/symptoms_log.csv");
 
-        // adds a header to the CSV file if the CSV doesn't exist yet
+        // Include a header row on first creation so the exported CSV is easy to read in Excel or share with a neurologist
         if (!Files.exists(filePath)) {
             Files.writeString(filePath, "Date,Symptom,Pressure,Temp,Humidity\n");
         }
 
+        // StandardOpenOption.APPEND is required because Files.writeString overwrites the file by default
         Files.writeString(filePath, csvLine, StandardOpenOption.APPEND);
-        IO.println("Success! Data saved to symptoms_log.csv.");
+        IO.println("Success! Data saved to data/symptoms_log.csv.");
 
     } catch (Exception e) {
         IO.println("Error saving data. Make sure you have internet and file permissions.");
@@ -128,7 +131,8 @@ void analyzeData() {
         for (int i = 1; i < lines.size(); i++) {
             String[] parts = lines.get(i).split(",");
             if (parts.length < 5) {
-                continue; // skip broken lines
+                // Skip malformed or blank rows rather than crashing the entire analysis
+                continue;
             }
 
             String symptom = parts[1];
@@ -176,7 +180,7 @@ void analyzeData() {
 
 void clearLog() {
     String confirm = IO.readln("Are you sure you want to delete all logged data? This cannot be undone. (Y/N): ").toUpperCase();
-    
+
     if (confirm.equals("Y")) {
         try {
             Files.deleteIfExists(Path.of("data/symptoms_log.csv"));
@@ -190,14 +194,20 @@ void clearLog() {
 }
 
 String extractJsonValue(String json, String key) {
+    // Use lastIndexOf instead of indexOf because Open-Meteo sends a "current_units" block
+    // before the actual "current" values, so indexOf would accidentally grab "hPa"/"°C" instead of numbers
     int keyIndex = json.lastIndexOf(key);
     if (keyIndex == -1) {
         return "0";
     }
-    
+
     int startIndex = keyIndex + key.length();
     int endIndex = json.indexOf(",", startIndex);
-    if (endIndex == -1) endIndex = json.indexOf("}", startIndex); // If it's the last item
-    
+    // The final field in the JSON object ends with '}' rather than a comma
+    if (endIndex == -1) {
+        endIndex = json.indexOf("}", startIndex);
+    }
+
     return json.substring(startIndex, endIndex).trim();
+
 }
