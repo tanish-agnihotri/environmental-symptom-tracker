@@ -1,0 +1,383 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="3trDgtC0aZ4VK0cnfew-">
+    <mxGraphModel dx="2209" dy="885" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_-BidZanhg-PYFZpsSpK-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Start: Run Program" vertex="1">
+          <mxGeometry height="80" width="120" x="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-2" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="380" as="sourcePoint" />
+            <mxPoint x="200" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="HTTP GET Request" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="200.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-4" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;dashed=1;" target="_-BidZanhg-PYFZpsSpK-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="830" y="290.5" as="sourcePoint" />
+            <mxPoint x="760" y="230.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;perimeterSpacing=0;strokeColor=#d6b656;strokeWidth=2;dashed=1;fillColor=#fff2cc;" value="Open-Meteo API" vertex="1">
+          <mxGeometry height="60" width="120" x="810" y="200.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-6" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="_-BidZanhg-PYFZpsSpK-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="680" y="230.5" as="sourcePoint" />
+            <mxPoint x="810" y="230.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Request API Data" vertex="1">
+          <mxGeometry height="30" width="60" x="715" y="200.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-8" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-47" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="629.9999999999998" y="260.5000000000001" as="sourcePoint" />
+            <mxPoint x="630" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Parse JSON for pressure, temperature, and humidity" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-10" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-54" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="305" as="sourcePoint" />
+            <mxPoint x="880" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Format data and append to CSV" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-12" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-15" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;dashed=1;" target="_-BidZanhg-PYFZpsSpK-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="940" y="545" as="sourcePoint" />
+            <mxPoint x="1010.7106781186548" y="495" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="data/&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;symptoms_log.csv&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="820" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-14" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-11" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="_-BidZanhg-PYFZpsSpK-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="940" y="495" as="sourcePoint" />
+            <mxPoint x="1050" y="495" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Writes new row" vertex="1">
+          <mxGeometry height="30" width="60" x="860" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-16" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-18" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="_-BidZanhg-PYFZpsSpK-37" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="230.5" as="sourcePoint" />
+            <mxPoint x="310" y="180.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="_-BidZanhg-PYFZpsSpK-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260.0000000000002" y="230.5" as="sourcePoint" />
+            <mxPoint x="360" y="230.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="User chooses 1 (Log)" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="215.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-19" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="194" y="284" as="sourcePoint" />
+            <mxPoint x="200" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="_-BidZanhg-PYFZpsSpK-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="285" as="sourcePoint" />
+            <mxPoint x="200" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="User chooses 2 (Analyze&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="170" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Read historical data" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Calculate average pressure, temperature, and humidityfor days with and without headaches and brain fog" vertex="1">
+          <mxGeometry height="90" width="140" x="130" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-30" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-67" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="375" as="sourcePoint" />
+            <mxPoint x="580" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-31" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Print statistics to terminal" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-32" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-69" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="505" as="sourcePoint" />
+            <mxPoint x="580" y="455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="End" vertex="1">
+          <mxGeometry height="80" width="120" x="-40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-34" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-73" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="725" as="sourcePoint" />
+            <mxPoint x="200" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-36" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Main Menu: Log, Analyze, Clear, Exit?" vertex="1">
+          <mxGeometry height="115" width="120" x="140" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-37" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Prompt user for Symptoms (Y/N)" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="200.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-38" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-102" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="430" as="sourcePoint" />
+            <mxPoint x="570" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Returns JSON string" vertex="1">
+          <mxGeometry height="30" width="75" x="715" y="230.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-43" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-42" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;dashed=1;" target="_-BidZanhg-PYFZpsSpK-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="715" y="289" as="sourcePoint" />
+            <mxPoint x="750" y="288" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-45" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" target="_-BidZanhg-PYFZpsSpK-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="820" y="270" as="sourcePoint" />
+            <mxPoint x="805" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-52" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="_-BidZanhg-PYFZpsSpK-47" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="261" as="sourcePoint" />
+            <mxPoint x="630" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;nbsp;Passes JSON string" vertex="1">
+          <mxGeometry height="30" width="75" x="592.5" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-55" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-9" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-54" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="400" as="sourcePoint" />
+            <mxPoint x="630" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Passes parsed variables" vertex="1">
+          <mxGeometry height="30" width="90" x="585" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-58" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-11" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="580" as="sourcePoint" />
+            <mxPoint x="630" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-59" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-71" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="730" as="sourcePoint" />
+            <mxPoint x="1050" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-60" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1050" y="730" as="sourcePoint" />
+            <mxPoint x="1050" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-61" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-36" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1050" y="180" as="sourcePoint" />
+            <mxPoint x="720" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-62" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-64" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="560" y="560" as="sourcePoint" />
+            <mxPoint x="610" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-66" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-13" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-64" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="590" />
+            </Array>
+            <mxPoint x="820" y="600" as="sourcePoint" />
+            <mxPoint x="260" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reads all rows" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-68" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-22" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-67" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="445" as="sourcePoint" />
+            <mxPoint x="200" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Passes list of rows" vertex="1">
+          <mxGeometry height="30" width="60" x="170" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-70" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-29" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-69" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="605" as="sourcePoint" />
+            <mxPoint x="200" y="685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-69" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Passes averages" vertex="1">
+          <mxGeometry height="30" width="60" x="170" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-72" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" target="_-BidZanhg-PYFZpsSpK-71" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="730" as="sourcePoint" />
+            <mxPoint x="1050" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Returns to Menu" vertex="1">
+          <mxGeometry height="30" width="60" x="810" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-74" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-31" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="_-BidZanhg-PYFZpsSpK-73" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="745" as="sourcePoint" />
+            <mxPoint x="200" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Returns to Menu" vertex="1">
+          <mxGeometry height="30" width="60" x="170" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-75" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="850" as="sourcePoint" />
+            <mxPoint x="120" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-76" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="850" as="sourcePoint" />
+            <mxPoint x="120" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-77" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" target="_-BidZanhg-PYFZpsSpK-36" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="320" as="sourcePoint" />
+            <mxPoint x="400" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-78" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-81" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-79" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="540" as="sourcePoint" />
+            <mxPoint x="40" y="230.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-79" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Prompt confirm deletion (Y/N)" vertex="1">
+          <mxGeometry height="60" width="120" x="-80" y="200.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-82" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-36" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-81" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="231" as="sourcePoint" />
+            <mxPoint x="30" y="231" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-81" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="User chooses 4" vertex="1">
+          <mxGeometry height="30" width="60" x="60" y="215.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-83" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-85" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-84" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="540" as="sourcePoint" />
+            <mxPoint x="-20" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Delete CSV file" vertex="1">
+          <mxGeometry height="60" width="120" x="-80" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-86" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-79" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-85" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-20" y="260" as="sourcePoint" />
+            <mxPoint x="-20" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-85" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="If Y" vertex="1">
+          <mxGeometry height="30" width="60" x="-50" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-87" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-84" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.75;exitY=1;exitDx=0;exitDy=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="540" as="sourcePoint" />
+            <mxPoint x="10" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-88" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-90" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="10" y="890" as="sourcePoint" />
+            <mxPoint x="890" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-89" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="890" y="890" as="sourcePoint" />
+            <mxPoint x="890" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-94" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;dashed=1;" target="_-BidZanhg-PYFZpsSpK-90" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="10" y="890" as="sourcePoint" />
+            <mxPoint x="890" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-90" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Deletes file" vertex="1">
+          <mxGeometry height="30" width="60" x="400" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-95" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-84" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="540" as="sourcePoint" />
+            <mxPoint x="-120" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-96" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-120" y="390" as="sourcePoint" />
+            <mxPoint x="-120" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-97" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.33;entryY=0.157;entryDx=0;entryDy=0;entryPerimeter=0;" target="_-BidZanhg-PYFZpsSpK-36" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-120" y="190" as="sourcePoint" />
+            <mxPoint x="400" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-98" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-99" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.408;exitY=0.116;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="540" as="sourcePoint" />
+            <mxPoint x="60" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-101" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-36" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.408;exitY=0.116;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-99" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="189" y="186" as="sourcePoint" />
+            <mxPoint x="20" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-99" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="User chooses 3" vertex="1">
+          <mxGeometry height="30" width="60" x="70" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-103" edge="1" parent="1" source="_-BidZanhg-PYFZpsSpK-37" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_-BidZanhg-PYFZpsSpK-102" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="510" y="231" as="sourcePoint" />
+            <mxPoint x="570" y="231" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_-BidZanhg-PYFZpsSpK-102" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Passes Y/N string" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="215.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
