@@ -83,7 +83,14 @@ void logData() {
 
         String date = LocalDate.now().toString();
         String csvLine = date + "," + symptom + "," + pressureStr + "," + tempStr + "," + humidityStr + "\n";
-        Path filePath = Path.of("symptoms_log.csv");
+        
+
+        Path dataDir = Path.of("data");
+        if (!Files.exists(dataDir)) {
+            Files.createDirectory(dataDir);
+        }
+
+        Path filePath = Path.of("data/symptoms_log.csv");
 
         // adds a header to the CSV file if the CSV doesn't exist yet
         if (!Files.exists(filePath)) {
@@ -99,7 +106,7 @@ void logData() {
 }
 
 void analyzeData() {
-    Path filePath = Path.of("symptoms_log.csv");
+    Path filePath = Path.of("data/symptoms_log.csv");
     if (!Files.exists(filePath)) {
         IO.println("No data found! Please log some data first.");
         return;
@@ -172,7 +179,7 @@ void clearLog() {
     
     if (confirm.equals("Y")) {
         try {
-            Files.deleteIfExists(Path.of("symptoms_log.csv"));
+            Files.deleteIfExists(Path.of("data/symptoms_log.csv"));
             IO.println("Log file successfully deleted. Starting fresh!");
         } catch (Exception e) {
             IO.println("Failed to delete log file.");
@@ -194,4 +201,3 @@ String extractJsonValue(String json, String key) {
     
     return json.substring(startIndex, endIndex).trim();
 }
-
